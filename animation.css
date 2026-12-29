@@ -1,0 +1,367 @@
+/* ===============================================
+   Buttons and leftside content HERO TEXT ANIMATION
+================================================== */
+
+@keyframes heroTextReveal {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        /* opacity 0 : Text bilkul invisible, 0px: Ab text apni original position par aa jayega */
+        transform: translateY(0px);
+    }
+}
+
+.hero-content h1 {
+    animation: heroTextReveal 0.8s ease both;
+}
+
+.hero-content p {
+    animation: heroTextReveal 0.8s ease 0.15s both;
+}
+
+.hero-buttons {
+    animation: heroTextReveal 0.8s ease 0.3s both;
+}
+
+
+
+
+/*  COLLECTION CARD HOVER ANIMATION AND PRODUCT IMAGE HOVER */
+
+.product-image {
+    overflow: hidden;
+}
+
+.product-image img {
+    transition: transform var(--transition-smooth);
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.09);
+}
+
+
+.product-card {
+    transition: transform var(--transition-smooth);
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+}
+
+
+
+/* Page 2 Occasion card hover animation */
+
+.occasion-card {
+    transition: transform var(--transition-smooth);
+}
+
+.occasion-card:hover {
+    transform: translateY(-6px);
+}
+
+.occasion-button {
+    transition: 0.3s ease;
+}
+
+.occasion-button:hover {
+    background-color: #4d0910;
+    transform: translateY(-3px);
+}
+
+
+
+
+/* Button ki normal state */
+.hero-buttons a {
+    transition: background-color var(--transition-fast),
+        color var(--transition-fast),
+        transform var(--transition-fast);
+}
+
+/* Mouse button par aane par */
+.hero-buttons a:hover {
+    transform: translateY(-3px);
+}
+
+
+
+/* NEWSLETTER IMAGE FADE-IN */
+
+@keyframes newsletterImageReveal {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.newsletter-image {
+    animation: newsletterImageReveal 1s ease both;
+}
+
+.newsletter-image img:hover {
+    transform: scale(1.09);
+}
+
+
+/* Navbar page load animation */
+.navbar {
+    animation: navbarReveal 0.8s ease both;
+}
+
+@keyframes navbarReveal {
+    from {
+        opacity: 0;
+        transform: translateX(-15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+
+
+/* Nav icons smooth hover */
+.nav-icons button {
+    transition: transform var(--transition-fast),
+                color var(--transition-fast);
+}
+
+.nav-icons button:hover {
+    transform: translateY(-3px);
+    color: #650b15;
+}
+
+
+.nav-item a {
+    transition: transform var(--transition-fast),
+                color var(--transition-fast);
+}
+.nav-item a:hover {
+    transform: translateY(-3px);
+    color: #650b15;
+}
+
+.container-fluid a{
+    transition: transform var(--transition-fast),
+                color var(--transition-fast);
+}
+
+
+.container-fluid a:hover{
+    transform: translateY(-3px);
+    color: #650b15;
+
+}
+
+
+
+
+/* Collection heading animation */
+.collection-header h2 {
+    animation: collectionFadeIn 0.8s ease both;
+}
+
+.collection-header p {
+    animation: collectionFadeIn 0.8s ease 0.2s both;
+}
+
+.collection-header a {
+    animation: collectionFadeIn 0.8s ease 0.3s both;
+}
+
+@keyframes collectionFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+/* Saree images hover and transition */
+.sareeSwiper .swiper-slide img {
+    transition: transform 0.5s ease;
+}
+
+.sareeSwiper .swiper-slide:hover img {
+    transform: scale(1.08);
+}
+
+/* Arrow button hover */
+.sareeSwiper .card-arrow {
+    transition: transform 0.3s ease,
+                background-color 0.3s ease;
+}
+
+.sareeSwiper .swiper-slide:hover .card-arrow {
+    transform: translateX(4px);
+}
+
+
+
+
+
+
+/* Saree slider: images appear one by one */
+.sareeSwiper .swiper-slide {
+    animation: sareeReveal 0.8s ease both;
+}
+
+.sareeSwiper .swiper-slide:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.sareeSwiper .swiper-slide:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.sareeSwiper .swiper-slide:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.sareeSwiper .swiper-slide:nth-child(4) {
+    animation-delay: 0.4s;
+}
+
+.sareeSwiper .swiper-slide:nth-child(5) {
+    animation-delay: 0.5s;
+}
+
+.sareeSwiper .swiper-slide:nth-child(6) {
+    animation-delay: 0.6s;
+}
+
+.sareeSwiper .swiper-slide:nth-child(7) {
+    animation-delay: 0.7s;
+}
+
+.sareeSwiper .swiper-slide:nth-child(8) {
+    animation-delay: 0.8s;
+}
+
+@keyframes sareeReveal {
+    from {
+        opacity: 0;
+        transform: translateY(25px) scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+
+/* whatsapp card */
+.shopping-card-image img{
+    transition : transform var(--transition-smooth)
+
+}
+
+.shopping-card-image img:hover{
+    transform: scale(1.09);
+}
+
+
+
+
+
+
+
+
+
+
+
+.footer-column a{
+    transition: transform var(--transition-fast),
+                color var(--transition-fast);
+}
+
+.footer-column a:hover {
+    transform: translateY(-3px);
+    color: #650b15;
+}
+
+
+/* color: text ke color mein change hoga, toh woh smoothly change hoga */
+.footer-contact{
+    transition: transform var(--transition-fast),
+                color var(--transition-fast);
+}
+
+.footer-contact a:hover {
+    transform: translateY(-3px);
+    color: #650b15;
+}
+
+.footer-services{
+    transition: transform var(--transition-fast),
+                color var(--transition-fast);
+}
+
+.footer-services h4:hover {
+    transform: translateY(-3px);
+}
+
+.footer-services i:hover {
+    transform: translateY(-3px);
+}
+
+
+.footer-legal {
+    transition: transform var(--transition-fast),
+                color var(--transition-fast);
+}
+
+.footer-legal a:hover{
+    transform: translateY(-3px);
+}
+
+.footer-legal span:hover{
+    transform: translateY(-3px);
+}
+
+
+.footer-legal strong:hover{
+    transform: translateY(-3px);
+}
+
+.footer-legal p:hover{
+    transform: translateY(-3px);
+}
+
+
+
+/* Initial state: element hidden rahega */
+.reveal-on-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition:
+        opacity 0.7s ease,
+        transform 0.7s ease;
+}
+
+/* Scroll par visible hone ke baad */
+.reveal-on-scroll.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+

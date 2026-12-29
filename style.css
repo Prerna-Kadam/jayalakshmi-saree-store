@@ -1,0 +1,4795 @@
+/* ==========================================================
+   GLOBAL ANIMATION VARIABLES
+   --transition-fast: chhote hover effects ke liye,
+   --transition-smooth: image zoom jaise effects ke liye.
+============================================================= */
+
+:root {
+    --transition-fast: 0.3s ease;
+    --transition-smooth: 0.5s ease;
+}
+
+
+
+.announcement-bar {
+    height: 30px;
+    background-color: #6f1018;
+    color: #fff;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 8px;
+    font-weight: 400;
+
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.announcement-bar .row {
+    height: 30px;
+}
+
+.announcement-bar i {
+    font-size: 9px;
+    margin-right: 6px;
+}
+
+.announcement-bar span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Navar styling */
+.navbar {
+    height: 45px;
+    background-color: #f8f5ef;
+    padding: 0 30px;
+}
+
+.navbar .container-fluid {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+}
+
+
+/* LOGO */
+
+.navbar-brand {
+    flex-shrink: 0;
+
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    font-weight: 500;
+
+    color: #8b1720 !important;
+    text-decoration: none;
+
+    margin-right: 40px;
+}
+
+.navbar-brand:hover {
+    color: #8b1720 !important;
+}
+
+
+/* NAVBAR CONTENT */
+
+.navbar-collapse {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    flex-grow: 1;
+    flex-wrap: nowrap;
+}
+
+
+/* MENU */
+
+.navbar-nav {
+    display: flex;
+    flex-direction: row;
+
+    align-items: center;
+
+    margin: 0;
+    padding: 0;
+
+    flex-wrap: nowrap;
+}
+
+.nav-item {
+    white-space: nowrap;
+}
+
+
+.nav-link {
+    color: #222 !important;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 10px;
+    font-weight: 500;
+
+    letter-spacing: 1px;
+    text-transform: uppercase;
+
+    margin: 0 8px;
+    padding: 8px 0 !important;
+}
+
+.nav-link:hover {
+    color: #8b1720 !important;
+}
+
+
+/* RIGHT SIDE ICONS */
+
+.nav-icons {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-left: 30px;
+    flex-shrink: 0;
+}
+
+.nav-icons button {
+    border: none;
+    background: transparent;
+
+    padding: 4px;
+
+    color: #222;
+
+    cursor: pointer;
+}
+
+.nav-icons i {
+    font-size: 17px;
+    font-weight: 300;
+}
+
+.nav-icons button:hover {
+    color: #8b1720;
+}
+
+
+
+
+
+/* background img style hai */
+.hero {
+    height: 600px;
+
+    /* background-image: url("images/women.png"); */
+    background-image:
+        linear-gradient(to right,
+            rgba(255, 255, 255, 0.85),
+            rgba(255, 255, 255, 0.25),
+            rgba(255, 255, 255, 0)),
+        url("images/women.png");
+
+    /* cover meaning: Empty space nahi chhodna. and center 15%: Image horizontally center mein rakho aur vertical positioning ko 15% point par rakho */
+    background-size: cover;
+    background-position: center 15%;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.hero-content {
+    position: absolute;
+
+    top: 90px;
+    left: 70px;
+    width: 420px;
+}
+
+
+.hero-content h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 64px;
+    font-weight: 500;
+    /* 3 lines ke beech ka gap kam karega */
+    line-height: 0.95;
+    /* letters thode closer */
+    letter-spacing: -1px;
+    color: #5b1017;
+    margin: 0 0 25px 0;
+}
+
+.hero-content p {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.7;
+    color: #333;
+    max-width: 380px;
+    margin: 0;
+}
+
+
+
+/* buttons ke liye */
+.hero-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.hero-buttons .btn {
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+
+    padding: 12px 20px;
+
+    border-radius: 0;
+}
+
+
+.btn-bridal {
+    background-color: #6f1018;
+    color: #fff;
+    border: 1px solid #6f1018;
+}
+
+.btn-bridal:hover {
+    background-color: #4f0b11;
+    color: #fff;
+}
+
+
+.btn-collection {
+    background-color: transparent;
+    color: #6f1018;
+    border: 1px solid #6f1018;
+}
+
+
+.btn-collection:hover,
+.btn-collection:focus,
+.btn-collection:active {
+    background-color: transparent !important;
+    color: #6f1018 !important;
+    border-color: #6f1018 !important;
+    box-shadow: none !important;
+}
+
+
+
+
+
+/* Hero rating */
+.hero-rating {
+    display: flex;
+    align-items: center;
+    margin-top: 28px;
+    gap: 20px;
+}
+
+
+/* CUSTOMER RATING */
+
+.customer-rating {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+/* AVATARS */
+
+.customer-avatars {
+    display: flex;
+    align-items: center;
+}
+
+.avatar {
+    width: 30px;
+    height: 30px;
+
+    border-radius: 50%;
+
+    background: #ddd;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 2px solid #f8f5ef;
+
+    margin-left: -6px;
+}
+
+.avatar:first-child {
+    margin-left: 0;
+}
+
+.avatar i {
+    font-size: 14px;
+    color: #555;
+}
+
+
+/* RATING TEXT */
+
+.rating-text {
+    font-family: 'Inter', sans-serif;
+}
+
+.rating-text strong {
+    font-size: 13px;
+    font-weight: 600;
+    color: #222;
+}
+
+.rating-text small {
+    display: block;
+
+    font-size: 8px;
+    color: #777;
+
+    margin-top: 2px;
+}
+
+.star {
+    color: #a51c2a;
+    font-size: 14px;
+    margin-left: 3px;
+}
+
+
+/* DIVIDER */
+
+.rating-divider {
+    width: 1px;
+    height: 42px;
+    background: #c9c4bc;
+}
+
+
+/* DELIVERY */
+.delivery-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.delivery-icon {
+    width: 32px;
+    height: 32px;
+
+    border: 1px solid #aaa;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.delivery-icon i {
+    font-size: 14px;
+    color: #555;
+}
+
+.delivery-info small {
+    display: block;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 8px;
+    color: #777;
+}
+
+.delivery-info strong {
+    display: block;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    color: #333;
+}
+
+/* COLLECTION SECTION : A WEAVY FOR EVERY STORY */
+
+.collection-section {
+    background: #f8f5ef;
+    padding: 28px 40px 35px;
+}
+
+
+/* HEADER */
+
+.collection-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 18px;
+}
+
+.collection-header h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    font-weight: 500;
+    color: #7a1720;
+    margin: 0;
+    line-height: 1;
+}
+
+
+/* CENTER DESCRIPTION */
+
+.collection-header p {
+    font-family: 'Inter', sans-serif;
+    width: 190px;
+
+    font-size: 10px;
+    font-weight: 800;
+    line-height: 1.5;
+
+    color: #777;
+    margin: 0;
+}
+
+
+/* RIGHT LINK */
+
+.collection-header a {
+    font-family: 'Inter', sans-serif;
+
+    font-size: 8px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+
+    color: #7a1720;
+    text-decoration: none;
+
+    border-bottom: 1px solid #7a1720;
+
+    padding-bottom: 3px;
+
+    white-space: nowrap;
+}
+
+
+
+
+/* SAREE SWIPER : kanjivaram,kasavu,etc ka hai */
+
+.sareeSwiper {
+    width: 100%;
+    overflow: hidden;
+}
+
+.sareeSwiper .swiper-slide img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.swiper-slide {
+    text-align: center;
+}
+
+/* ROUND IMAGES */
+
+.occasionSwiper .swiper-slide img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+    border: 4px solid white;
+}
+
+
+/* TITLE */
+
+.swiper-slide h3 {
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 13px;
+    font-weight: 500;
+
+    color: #222;
+
+    margin: 7px 0 1px;
+}
+
+
+/* SUBTITLE */
+
+.swiper-slide p {
+    font-family: 'Inter', sans-serif;
+
+    font-size: 6px;
+    font-weight: 400;
+
+    letter-spacing: 1px;
+
+    color: #777;
+
+    margin: 0;
+}
+
+
+
+
+/* arrows ke liye */
+.card-arrow {
+    width: 22px;
+    height: 22px;
+
+    margin-top: 8px;
+
+    border: 1px solid #999;
+    border-radius: 50%;
+
+    background: transparent;
+
+    color: #555;
+
+    font-size: 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-left: auto;
+    margin-right: auto;
+
+    cursor: pointer;
+}
+
+.card-arrow:hover {
+    background: #6f1018;
+    color: white;
+    border-color: #6f1018;
+}
+
+
+
+/* =========================================================
+   page2 of website page: OCCASION SECTION
+========================================================= */
+
+.occasion-section {
+    position: relative;
+
+    min-height: 760px;
+
+    background:
+        radial-gradient(circle at 8% 18%,
+            rgba(190, 38, 55, 0.10),
+            transparent 12%),
+        radial-gradient(circle at 96% 28%,
+            rgba(190, 38, 55, 0.08),
+            transparent 14%),
+        #f8f5ef;
+
+    overflow: hidden;
+
+    padding: 45px 70px 55px;
+}
+
+
+
+
+/* =========================================================
+   MAIN CONTENT
+========================================================= */
+
+.occasion-content {
+    position: relative;
+
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    text-align: center;
+
+    z-index: 2;
+}
+
+
+
+
+
+/* =========================================================
+   TOP LABEL
+========================================================= */
+
+.occasion-label {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 16px;
+
+    margin-bottom: 18px;
+}
+
+.occasion-label span {
+    display: block;
+
+    width: 45px;
+    height: 1px;
+
+    background-color: #999;
+}
+
+.occasion-label p {
+    margin: 0;
+
+    font-family: 'Inter', sans-serif;
+
+    font-size: 9px;
+    font-weight: 500;
+
+    letter-spacing: 2px;
+
+    color: #777;
+
+    text-transform: uppercase;
+}
+
+
+
+
+/* =========================================================
+   MAIN HEADING
+========================================================= */
+
+.occasion-content h2 {
+    margin: 0;
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 48px;
+    font-weight: 500;
+
+    line-height: 1.05;
+
+    color: #74151d;
+}
+
+.occasion-content h2 em {
+    font-style: italic;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.occasion-description {
+    margin: 10px auto 25px;
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 17px;
+    font-weight: 400;
+
+    line-height: 1.2;
+
+    color: #777;
+}
+
+
+
+/* =========================================================
+   SLIDER AREA
+========================================================= */
+
+.occasion-slider {
+    position: relative;
+
+    width: 100%;
+
+    margin-top: 10px;
+}
+
+
+
+/* =========================================================
+   SWIPER
+========================================================= */
+
+.occasionSwiper {
+    width: 100%;
+
+    overflow: hidden;
+
+    padding: 0 5px 20px;
+}
+
+
+/* =========================================================
+   SWIPER SLIDE
+========================================================= */
+
+.occasionSwiper .swiper-slide {
+    position: relative;
+
+    height: 430px;
+
+    overflow: hidden;
+
+    text-align: center;
+
+    border-radius: 140px 140px 0 0;
+
+    background: #ddd;
+}
+
+
+/* =========================================================
+   CARD IMAGE
+========================================================= */
+
+.occasionSwiper .occasion-card>img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    border: none;
+
+    border-radius: 0;
+}
+
+
+/* =========================================================
+   WHITE CURVED CARD BOTTOM
+========================================================= */
+
+.occasion-card::after {
+    content: "";
+
+    position: absolute;
+
+    left: -15%;
+    bottom: -105px;
+
+    width: 130%;
+    height: 230px;
+
+    background: #f8f5ef;
+
+    border-radius: 50% 50% 0 0;
+
+    z-index: 2;
+}
+
+
+
+/* =========================================================
+   CARD CONTENT
+========================================================= */
+
+.occasion-card-content {
+    position: absolute;
+
+    left: 14px;
+    right: 14px;
+
+    bottom: 12px;
+
+    z-index: 3;
+}
+
+/* CARD NUMBER */
+
+.occasion-card-content small {
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-family: 'Inter', sans-serif;
+
+    font-size: 7px;
+    font-weight: 500;
+
+    letter-spacing: 1px;
+
+    color: #777;
+}
+
+/* CARD TITLE */
+
+.occasion-card-content h3 {
+    margin: 0 0 5px;
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 23px;
+    font-weight: 500;
+
+    line-height: 1;
+
+    color: #74151d;
+}
+
+
+/* CARD DESCRIPTION */
+
+.occasion-card-content p {
+    margin: 0;
+
+    font-family: 'Inter', sans-serif;
+
+    font-size: 6px;
+    font-weight: 500;
+
+    line-height: 1.5;
+
+    letter-spacing: 1px;
+
+    color: #777;
+}
+
+
+/* =========================================================
+   SWIPER ARROWS
+========================================================= */
+
+.occasion-slider .swiper-button-prev,
+.occasion-slider .swiper-button-next {
+    width: 38px;
+    height: 38px;
+    margin-top: -20px;
+    border: 1px solid #aaa;
+    border-radius: 50%;
+    background: rgba(248, 245, 239, 0.9);
+    color: #777;
+    z-index: 10;
+}
+
+/* REMOVE DEFAULT SWIPER ARROW SIZE */
+
+.occasion-slider .swiper-button-prev::after,
+.occasion-slider .swiper-button-next::after {
+    font-size: 13px;
+
+    font-weight: 400;
+}
+
+
+/* ARROW POSITION */
+
+.occasion-slider .swiper-button-prev {
+    left: -40px;
+}
+
+.occasion-slider .swiper-button-next {
+    right: -40px;
+}
+
+
+/* HOVER */
+
+.occasion-slider .swiper-button-prev:hover,
+.occasion-slider .swiper-button-next:hover {
+    background: #74151d;
+
+    border-color: #74151d;
+
+    color: #fff;
+}
+
+/* PAGINATION DOTS */
+
+.occasion-pagination {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 7px;
+
+    margin-top: 5px;
+}
+
+
+/* SWIPER PAGINATION BULLETS */
+
+.occasion-pagination .swiper-pagination-bullet {
+    width: 7px;
+    height: 7px;
+
+    margin: 0 !important;
+
+    background: #d8d1ca;
+
+    opacity: 1;
+}
+
+.occasion-pagination .swiper-pagination-bullet-active {
+    background: #74151d;
+}
+
+/* =========================================================
+   EXPLORE BUTTON
+========================================================= */
+
+.occasion-button {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 14px;
+
+    margin-top: 22px;
+
+    padding: 12px 24px;
+
+    background: #74151d;
+
+    color: #fff;
+
+    font-family: 'Inter', sans-serif;
+
+    font-size: 8px;
+    font-weight: 500;
+
+    letter-spacing: 1.5px;
+
+    text-decoration: none;
+
+    text-transform: uppercase;
+
+    transition: 0.3s ease;
+}
+
+.occasion-button span {
+    font-size: 13px;
+}
+
+.occasion-button:hover {
+    background: #571017;
+
+    color: #fff;
+}
+
+
+/* =========================================================
+   LEFT / RIGHT DECORATIVE TEXT
+========================================================= */
+
+.occasion-side-text {
+    position: absolute;
+
+    top: 45px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    z-index: 1;
+
+    font-family: 'Inter', sans-serif;
+
+    font-size: 6px;
+    font-weight: 600;
+
+    line-height: 1.6;
+
+    letter-spacing: 1.5px;
+
+    color: #777;
+}
+
+.occasion-side-left {
+    left: 40px;
+
+    align-items: flex-start;
+}
+
+.occasion-side-right {
+    right: 40px;
+
+    align-items: center;
+
+    text-align: center;
+}
+
+
+/* SIDE LINE */
+
+.side-line {
+    width: 18px;
+    height: 1px;
+
+    margin-top: 16px;
+
+    background: #aaa;
+}
+
+
+/* RIGHT FLOWER ICON */
+
+.flower-icon {
+    margin-bottom: 8px;
+
+    font-size: 28px;
+
+    line-height: 1;
+
+    color: #aaa;
+}
+
+
+
+
+/* page 3 design of website */
+/* LATEST DESIGNS SECTION */
+
+.latest-section {
+    padding: 40px 4.5% 0;
+    background: #f8f6f1;
+    overflow: hidden;
+}
+
+
+/* Section Header */
+.latest-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 35px;
+}
+
+
+.latest-label {
+    display: block;
+    font-family: "Inter'", sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+
+.latest-heading h2 {
+    margin: 0;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 52px;
+    font-weight: 400;
+    line-height: 1;
+    color: #7e1118
+}
+
+.latest-heading p {
+    margin: 12px 0 0;
+    font-family: "Inter", sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #666;
+}
+
+
+
+/* RIGHT SIDE OF HEADER */
+.latest-header-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 15px;
+}
+
+
+.view-arrivals {
+    color: #7e1118;
+    text-decoration: none;
+    font-family: "Inter", sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    border-bottom: 1px solid #7e1118;
+    padding-bottom: 6px;
+}
+
+.latest-arrows {
+    display: flex;
+    gap: 18px;
+}
+
+.latest-arrows button {
+    width: 34px;
+    height: 34px;
+    border: 1px solid #bcb8b0;
+    border-radius: 50%;
+    background: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* arrow ka size */
+    font-size: 18px;
+    color: #555;
+    cursor: pointer;
+
+}
+
+
+
+
+/* SWIPER */
+.latestSwiper {
+    width: 100%;
+    overflow: hidden;
+}
+
+
+.latestSwiper .swiper-wrapper {
+    align-items: stretch;
+}
+
+.latestSwiper .swiper-slide {
+    height: auto;
+}
+
+
+/* PRODUCT CARD */
+
+.product-card {
+    background: transparent;
+    min-width: 0;
+}
+
+/* PRODUCT IMAGE 0.72 means portrait width kam aur height zyada ye parent cont ki width leke size adjust karta hai*/
+.product-image {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 0.72;
+    overflow: hidden;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+
+    object-fit: cover;
+    /* object-position: top; */
+
+    transition: transform 0.4s ease;
+}
+
+.product-card:hover .product-image img {
+    /* image slowly 1.03 times zoom hogi */
+    transform: scale(1.03);
+}
+
+
+/* PRODUCT BADGE */
+
+.product-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+
+    background: #fff;
+    color: #333;
+
+    padding: 6px 10px;
+
+    font-family: "Inter", sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+
+/* WISHLIST BUTTON */
+.wishlist-btn {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+
+    width: 34px;
+    height: 34px;
+
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    border-radius: 50%;
+
+    background: rgba(0, 0, 0, 0.15);
+
+    color: #fff;
+
+    font-size: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+}
+
+
+/* PRODUCT INFO */
+
+.product-info {
+    padding-top: 14px;
+    text-align: left;
+}
+
+
+.product-info h3 {
+    margin: 0;
+
+    font-family: "Inter", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+
+    color: #333;
+}
+
+
+.product-info p {
+    margin: 5px 0 10px;
+    font-family: "Inter", sans-serif;
+    font-size: 11px;
+    font-weight: 300;
+    line-height: 1;
+    color: #777;
+}
+
+/* .product-subtitle {
+    margin: 5px 0 10px;
+    font-family: "Inter", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.4;
+    color: #777;
+} */
+
+
+/* PRODUCT RATING*/
+.product-rating {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 2px;
+    margin-bottom: 8px;
+}
+
+
+.rating-star {
+    border: none;
+    background: transparent;
+
+    padding: 0;
+
+    width: 17px;
+    height: 17px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+}
+
+.rating-star i {
+    font-size: 14px;
+    color: #b77b00;
+}
+
+.product-rating>span {
+    margin-left: 5px;
+
+    font-family: "Inter", sans-serif;
+    font-size: 11px;
+
+    color: #666;
+}
+
+
+.rating-star:hover i {
+    transform: scale(1.15);
+}
+
+.rating-star:focus {
+    outline: none;
+}
+
+/* PRODUCT PRICE */
+.product-price {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    margin-bottom: 10px;
+
+    font-family: "Inter", sans-serif;
+}
+
+.product-price strong {
+    font-size: 14px;
+    color: #222;
+}
+
+.product-price del {
+    font-size: 12px;
+    color: #888;
+}
+
+
+.product-price>span {
+    font-size: 11px;
+    font-weight: 600;
+
+    color: #9b1c1c;
+}
+
+
+/* PRODUCT COLORS */
+.product-colors {
+    display: flex;
+    gap: 7px;
+
+    margin-bottom: 14px;
+}
+
+
+.product-colors span {
+    width: 15px;
+    height: 15px;
+
+    border-radius: 50%;
+
+    border: 1px solid #d2cec7;
+}
+
+
+/* Product 1 colors */
+.product-card:nth-child(1) .product-colors span:nth-child(1) {
+    background: #d9a999;
+}
+
+.product-card:nth-child(1) .product-colors span:nth-child(2) {
+    background: #e6c7b8;
+}
+
+.product-card:nth-child(1) .product-colors span:nth-child(3) {
+    background: #c5b5a5;
+}
+
+
+/* Product 2 colors */
+.product-card:nth-child(2) .product-colors span:nth-child(1) {
+    background: #e6dfd1;
+}
+
+.product-card:nth-child(2) .product-colors span:nth-child(2) {
+    background: #d9bb82;
+}
+
+.product-card:nth-child(2) .product-colors span:nth-child(3) {
+    background: #c7a76b;
+}
+
+
+
+/* Product 3 colors */
+.product-card:nth-child(3) .product-colors span:nth-child(1) {
+    background: #7e1118;
+}
+
+.product-card:nth-child(3) .product-colors span:nth-child(2) {
+    background: #a9925e;
+}
+
+.product-card:nth-child(3) .product-colors span:nth-child(3) {
+    background: #77846a;
+}
+
+
+/* Product 4 colors */
+.product-card:nth-child(4) .product-colors span:nth-child(1) {
+    background: #a9b49c;
+}
+
+.product-card:nth-child(4) .product-colors span:nth-child(2) {
+    background: #d3b8ac;
+}
+
+.product-card:nth-child(4) .product-colors span:nth-child(3) {
+    background: #d5d0bd;
+}
+
+.festivalSwiper .swiper-slide:nth-child(4) .product-colors span:nth-child(4) {
+    background: #f5f1e8;
+}
+
+/* ADD TO CART */
+.add-cart-btn {
+    width: 100%;
+
+    min-height: 38px;
+
+    border: none;
+
+    background: #292929;
+    color: #fff;
+
+    font-family: "Inter", sans-serif;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 9px;
+
+    cursor: pointer;
+
+    transition: background 0.3s ease;
+}
+
+
+.add-cart-btn:hover {
+    background: #7e1118;
+}
+
+
+.add-cart-btn i {
+    font-size: 15px;
+}
+
+
+
+/* SERVICE FEATURES */
+.service-features {
+
+    margin-top: 32px;
+    padding: 24px 0;
+
+    border-top: 1px solid #d8d4cc;
+}
+
+.service-item {
+    display: flex;
+    align-items: center;
+
+    gap: 14px;
+
+    padding: 0 25px;
+
+    border-right: 1px solid #d8d4cc;
+}
+
+.service-item:last-child {
+    border-right: none;
+}
+
+.service-item>i {
+    font-size: 25px;
+    color: #333;
+}
+
+.service-item div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+
+.service-item strong {
+    font-family: "Inter", sans-serif;
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #333;
+}
+
+
+.service-item span {
+    font-family: "Inter", sans-serif;
+    font-size: 11px;
+    color: #777;
+}
+
+
+
+
+
+
+/* PAGE 4 - WEDDING HERO reuse kiye hai .hero ke properties ko */
+
+.wedding-hero {
+    background-image:
+        linear-gradient(to right,
+            rgba(255, 255, 255, 0.85),
+            rgba(255, 255, 255, 0.25),
+            rgba(255, 255, 255, 0)),
+        url("images/wedding-hero.png");
+}
+
+
+.hero-content {
+    top: 55px;
+    left: 48px;
+    width: 430px;
+}
+
+/* LABEL */
+
+.wedding-hero .hero-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-bottom: 20px;
+
+    font-family: "Inter", sans-serif;
+    font-size: 8px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+
+    color: #777;
+    text-transform: uppercase;
+}
+
+.wedding-hero .hero-label span {
+    width: 50px;
+    height: 1px;
+
+    background-color: #999;
+}
+
+
+/* HERO HEADING */
+
+.wedding-hero .hero-content h1 {
+    font-size: 48px;
+}
+
+
+/* HERO DESCRIPTION */
+
+.wedding-hero .hero-content p {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 1.35;
+    color: #777;
+}
+
+/* =========================================
+   PAGE 4 - WEDDING HERO BUTTONS
+========================================= */
+
+.wedding-hero .hero-buttons {
+    margin-top: 30px;
+    gap: 10px !important;
+    align-items: flex-start;
+    flex-direction: column !important;
+}
+
+.wedding-hero .hero-buttons .btn {
+    width: 200px;
+    min-height: 40px;
+
+    padding: 10px 15px;
+
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+
+/* =========================================
+   WEDDING HERO FEATURES
+========================================= */
+
+.wedding-features {
+    margin-top: 35px;
+    gap: 0;
+}
+
+.wedding-feature {
+    padding: 0 18px;
+
+    font-family: "Inter", sans-serif;
+    font-size: 7px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    line-height: 1.7;
+
+    color: #7b7070;
+
+    border-right: 1px solid #aaa;
+}
+
+.wedding-feature:first-child {
+    padding-left: 0;
+}
+
+.wedding-feature:last-child {
+    border-right: none;
+}
+
+
+/* =========================================
+   WEDDING HERO - RIGHT SIDE TEXT
+========================================= */
+
+.wedding-side-text {
+    position: absolute;
+
+    top: 70px;
+    right: 45px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    font-family: "Inter", sans-serif;
+    font-size: 7px;
+    font-weight: 500;
+
+    letter-spacing: 1.5px;
+    line-height: 1.6;
+
+    color: #fff;
+}
+
+.wedding-side-line {
+    width: 20px;
+    height: 1px;
+
+    margin-top: 10px;
+
+    background-color: rgba(255, 255, 255, 0.8);
+}
+
+
+
+
+/* =========================================
+   page4: WEDDING COLLECTION PRODUCTS
+========================================= */
+
+.wedding-products {
+    padding: 18px 28px 35px;
+}
+
+/* Reuse existing product-card design */
+.wedding-products .product-card {
+    height: auto;
+}
+
+/* Wedding product images */
+.wedding-products .product-image {
+    aspect-ratio: 0.72;
+    overflow: hidden;
+}
+
+.wedding-products .product-image img {
+    width: 100%;
+    height: 100%;
+    /* Box pura fill hoga, image ka kuch part crop ho sakta hai */
+    object-fit: cover;
+    object-position: top;
+    display: block;
+}
+
+/* Product name */
+.wedding-products .product-info h3 {
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+/* Rating */
+.wedding-products .product-rating {
+    margin-bottom: 5px;
+}
+
+/* Price */
+.wedding-products .product-price {
+    margin-bottom: 8px;
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+
+    .wedding-products {
+        padding: 15px;
+    }
+
+}
+
+
+
+/* =========================================================
+   PAGE 5 - FESTIVAL COLLECTION SECTION
+========================================================= */
+
+
+/* =========================================================
+   MAIN FESTIVAL SECTION
+========================================================= */
+
+.festival-section {
+
+    position: relative;
+
+    background: #f8f5ef;
+
+    min-height: 760px;
+
+    padding: 40px 70px 35px;
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   DECORATIVE SIDE IMAGES
+========================================================= */
+
+.festival-side-image {
+
+    position: absolute;
+
+    z-index: 1;
+
+    pointer-events: none;
+}
+
+
+
+/* =========================================================
+   LEFT DECORATIVE IMAGE
+========================================================= */
+
+.festival-left-image {
+
+    left: 0;
+
+    top: 20px;
+
+    width: 125px;
+
+    max-width: 14%;
+
+    object-fit: contain;
+}
+
+
+/* =========================================================
+   RIGHT DECORATIVE IMAGE
+========================================================= */
+
+.festival-right-image {
+
+    right: -5px;
+
+    top: 135px;
+
+    width: 110px;
+
+    max-width: 12%;
+
+    object-fit: contain;
+}
+
+
+/* =========================================================
+   MAIN FESTIVAL CONTENT
+========================================================= */
+
+.festival-content {
+
+    position: relative;
+
+    width: 100%;
+
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    text-align: center;
+
+    z-index: 2;
+}
+
+
+/* =========================================================
+   TOP LABEL
+========================================================= */
+
+.festival-label {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    margin-bottom: 10px;
+}
+
+
+/* LABEL LINES */
+
+.festival-label span {
+
+    display: block;
+
+    width: 60px;
+
+    height: 1px;
+
+    background: #aaa;
+}
+
+
+/* LABEL TEXT */
+
+.festival-label p {
+
+    margin: 0;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 8px;
+
+    font-weight: 500;
+
+    letter-spacing: 2px;
+
+    color: #777;
+
+    text-transform: uppercase;
+}
+
+
+/* =========================================================
+   MAIN HEADING
+========================================================= */
+
+.festival-content h2 {
+
+    margin: 0;
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 48px;
+
+    font-weight: 500;
+
+    line-height: 1;
+
+    color: #74151d;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.festival-description {
+
+    margin: 8px auto 18px;
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 15px;
+
+    font-weight: 400;
+
+    line-height: 1.3;
+
+    color: #666;
+}
+
+
+/* =========================================================
+   FESTIVAL TABS
+========================================================= */
+
+.festival-tabs {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin: 0 auto 18px;
+
+    flex-wrap: wrap;
+}
+
+/* =========================================================
+   TAB BUTTON
+========================================================= */
+
+.festival-tabs button {
+
+    border: 1px solid #ddd8d0;
+
+    background: #faf8f3;
+
+    border-radius: 30px;
+
+    padding: 8px 22px;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 11px;
+
+    font-weight: 400;
+
+    letter-spacing: 0.5px;
+
+    color: #666;
+
+    cursor: pointer;
+
+    position: relative;
+
+    transition: all 0.3s ease;
+}
+
+
+/* =========================================================
+   TAB HOVER
+========================================================= */
+
+.festival-tabs button:hover {
+
+    border-color: #74151d;
+
+    color: #74151d;
+
+    background: #fff;
+}
+
+
+/* =========================================================
+   ACTIVE TAB
+========================================================= */
+
+.festival-tabs button.active {
+
+    background: #74151d;
+
+    border-color: #74151d;
+
+    color: #fff;
+}
+
+
+/* =========================================================
+   REMOVE OLD UNDERLINE
+========================================================= */
+
+.festival-tabs button.active::after {
+
+    display: none;
+}
+
+
+
+/* =========================================================
+   FESTIVAL DELIVERY MESSAGE
+========================================================= */
+
+.festival-delivery {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    margin-bottom: 28px;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 9px;
+
+    font-weight: 500;
+
+    letter-spacing: 1.5px;
+
+    color: #777;
+
+    text-transform: uppercase;
+}
+
+
+/* =========================================================
+   DELIVERY ICON
+========================================================= */
+
+.festival-delivery i {
+
+    font-size: 15px;
+
+    color: #74151d;
+
+    line-height: 1;
+}
+
+
+
+/* =========================================================
+   FESTIVAL EXPLORE BUTTON
+========================================================= */
+
+.festival-explore {
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    margin-top: 28px;
+
+    padding: 10px 20px;
+
+    background: transparent;
+
+    color: #74151d;
+
+    border: 1px solid #74151d;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 8px;
+    font-weight: 500;
+
+    letter-spacing: 1.5px;
+
+    text-decoration: none;
+
+    text-transform: uppercase;
+
+    transition: all 0.3s ease;
+}
+
+
+/* ARROW */
+
+.festival-explore span {
+
+    font-size: 13px;
+
+    line-height: 1;
+}
+
+
+/* HOVER */
+
+.festival-explore:hover {
+
+    background: #74151d;
+
+    color: #fff;
+
+}
+
+/* =========================================================
+   FESTIVAL PRODUCT CARD
+   Equal height structure
+========================================================= */
+
+.festivalSwiper .swiper-slide {
+
+    height: auto;
+}
+
+
+.festivalSwiper .product-card {
+
+    height: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+}
+
+
+.festivalSwiper .product-info {
+
+    display: flex;
+
+    flex-direction: column;
+
+    flex: 1;
+}
+
+
+.festivalSwiper .add-cart-btn {
+
+    margin-top: auto;
+}
+
+
+/* =========================================================
+   PAGE 6 - PERSONAL SHOPPING SECTION
+========================================================= */
+
+/* =========================================================
+   MAIN SECTION
+========================================================= */
+
+.personal-shopping-section {
+
+    position: relative;
+
+    background: #f8f5ef;
+
+    padding: 45px 30px 35px;
+
+    overflow: hidden;
+}
+
+/* =========================================================
+   SECTION HEADER
+========================================================= */
+
+.personal-shopping-header {
+
+    text-align: center;
+
+    margin-bottom: 22px;
+}
+
+
+/* =========================================================
+   TOP LABEL
+========================================================= */
+
+.personal-shopping-label {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 14px;
+
+    margin-bottom: 8px;
+}
+
+/* LABEL LINES */
+
+.personal-shopping-label span {
+
+    display: block;
+
+    width: 58px;
+
+    height: 1px;
+
+    background: #aaa;
+}
+
+/* LABEL TEXT */
+
+.personal-shopping-label p {
+
+    margin: 0;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 8px;
+
+    font-weight: 500;
+
+    letter-spacing: 1.8px;
+
+    color: #777;
+
+    text-transform: uppercase;
+}
+
+/* =========================================================
+   MAIN HEADING
+========================================================= */
+
+.personal-shopping-header h2 {
+
+    margin: 0;
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 38px;
+
+    font-weight: 500;
+
+    line-height: 1;
+
+    color: #74151d;
+}
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.personal-shopping-description {
+
+    margin: 7px auto 0;
+
+    max-width: 650px;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 10px;
+
+    font-weight: 400;
+
+    line-height: 1.5;
+
+    color: #666;
+}
+
+/* =========================================================
+   SHOPPING OPTIONS
+========================================================= */
+
+.shopping-options {
+
+    width: 100%;
+
+}
+
+
+/* =========================================================
+   SHOPPING CARD
+========================================================= */
+
+
+.shopping-card {
+
+    width: 100%;
+
+    height: 320px;
+
+    min-height: 0;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    background: #f5f0e8;
+}
+
+
+/* =========================================================
+   CARD CONTENT
+========================================================= */
+
+.shopping-card-content {
+
+    height: 100%;
+
+    padding: 22px 20px 18px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    min-width: 0;
+}
+
+
+/* =========================================================
+   CARD IMAGE
+========================================================= */
+
+.shopping-card-image {
+
+    min-height: 100%;
+
+    padding: 0;
+
+    overflow: hidden;
+}
+
+
+.shopping-card-image img {
+
+    width: 100%;
+
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+
+    object-position: center;
+}
+
+/* WHATSAPP IMAGE */
+
+.whatsapp-card .shopping-card-image img {
+
+    object-position: 55% center;
+}
+
+
+/* =========================================================
+   CARD LABEL
+========================================================= */
+
+.shopping-card-label {
+
+    margin: 0 0 10px;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 7px;
+
+    font-weight: 500;
+
+    letter-spacing: 1.5px;
+
+    color: #777;
+
+    text-transform: uppercase;
+}
+
+
+
+/* =========================================================
+   CARD HEADING
+========================================================= */
+
+.shopping-card h3 {
+
+    margin: 0 0 9px;
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 30px;
+
+    font-weight: 500;
+
+    line-height: 0.95;
+
+    color: #74151d;
+}
+
+
+
+/* =========================================================
+   CARD DESCRIPTION
+========================================================= */
+
+.shopping-card-description {
+
+    margin: 0;
+
+    max-width: 235px;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 9px;
+
+    font-weight: 400;
+
+    line-height: 1.55;
+
+    color: #666;
+}
+
+
+
+/* =========================================================
+   CARD BUTTON
+========================================================= */
+
+.shopping-card-button {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    width: fit-content;
+
+    margin-top: 12px;
+
+    padding: 9px 13px;
+
+    background: #74151d;
+
+    color: #fff;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 7px;
+
+    font-weight: 500;
+
+    letter-spacing: 1px;
+
+    text-decoration: none;
+
+    text-transform: uppercase;
+
+    transition: 0.3s ease;
+}
+
+
+/* BUTTON ICON */
+
+.shopping-card-button i {
+
+    font-size: 10px;
+}
+
+
+/* BUTTON ARROW */
+
+.shopping-card-button span:last-child {
+
+    font-size: 11px;
+
+    line-height: 1;
+}
+
+
+/* HOVER */
+
+.shopping-card-button:hover {
+
+    background: #571017;
+
+    color: #fff;
+}
+
+
+
+/* =========================================================
+   CARD FEATURES
+========================================================= */
+
+.shopping-features {
+
+    display: flex;
+
+    align-items: stretch;
+
+    margin-top: 30px;
+
+    padding-top: 16px;
+}
+
+
+
+/* =========================================================
+   SINGLE FEATURE
+========================================================= */
+
+.shopping-feature {
+
+    display: flex;
+
+    flex: 1;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 6px;
+
+    min-width: 0;
+
+    padding: 0 7px;
+
+    text-align: center;
+
+    border-right: 1px solid #d9d2c8;
+}
+
+
+/* REMOVE LAST BORDER */
+
+.shopping-feature:last-child {
+
+    border-right: none;
+}
+
+
+/* FEATURE ICON */
+
+.shopping-feature i {
+
+    font-size: 15px;
+
+    font-weight: 400;
+
+    color: #8d1c25;
+}
+
+
+/* FEATURE TEXT */
+
+.shopping-feature span {
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 6px;
+
+    font-weight: 400;
+
+    line-height: 1.4;
+
+    color: #777;
+}
+
+
+
+/* =========================================================
+   VISIT OUR STORES - BOTTOM BANNER
+========================================================= */
+
+.store-visit-banner {
+
+    position: relative;
+
+    width: 100%;
+
+    min-height: 98px;
+
+    margin-top: 18px;
+
+    padding: 18px 30px;
+
+    display: flex;
+
+    align-items: center;
+
+    background: #f8f5ef;
+
+    border: 1px solid #e5dfd5;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   LOCATION ICON
+========================================================= */
+
+.store-icon {
+
+    width: 42px;
+
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    color: #74151d;
+
+    font-size: 27px;
+}
+
+
+/* =========================================================
+   STORE CONTENT
+========================================================= */
+
+.store-content {
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    margin-left: 18px;
+
+    z-index: 2;
+}
+
+
+/* =========================================================
+   SMALL LABEL
+========================================================= */
+
+.store-label {
+
+    margin: 0 0 5px;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 8px;
+
+    font-weight: 500;
+
+    letter-spacing: 1.8px;
+
+    color: #777;
+
+    text-transform: uppercase;
+}
+
+
+/* =========================================================
+   MAIN STORE HEADING
+========================================================= */
+
+.store-content h3 {
+
+    margin: 0;
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 27px;
+
+    font-weight: 500;
+
+    line-height: 1;
+
+    color: #74151d;
+}
+
+
+/* =========================================================
+   STORE DESCRIPTION
+========================================================= */
+
+.store-content p:not(.store-label) {
+
+    margin: 6px 0 0;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 9px;
+
+    font-weight: 400;
+
+    line-height: 1.4;
+
+    color: #666;
+}
+
+
+/* =========================================================
+   FIND STORE BUTTON
+========================================================= */
+
+.store-button {
+
+    margin-left: auto;
+
+    margin-right: 200px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    min-width: 200px;
+
+    padding: 11px 20px;
+
+    border: 1px solid #999;
+
+    background: transparent;
+
+    color: #555;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 8px;
+
+    font-weight: 500;
+
+    letter-spacing: 1.2px;
+
+    text-decoration: none;
+
+    text-transform: uppercase;
+
+    transition: 0.3s ease;
+
+    z-index: 2;
+}
+
+
+/* =========================================================
+   BUTTON ARROW
+========================================================= */
+
+.store-button span:last-child {
+
+    font-size: 13px;
+
+    line-height: 1;
+}
+
+
+/* =========================================================
+   BUTTON HOVER
+========================================================= */
+
+.store-button:hover {
+
+    background: #74151d;
+
+    border-color: #74151d;
+
+    color: #fff;
+}
+
+
+/* =========================================================
+   RIGHT DECORATIVE IMAGE
+========================================================= */
+
+
+.store-decoration {
+
+    position: absolute;
+
+    right: 0;
+
+    bottom: 0;
+
+    width: 190px;
+
+    height: 100%;
+
+    opacity: 0.45;
+
+    pointer-events: none;
+
+    z-index: 1;
+
+    display: flex;
+
+    align-items: flex-end;
+
+    justify-content: flex-end;
+}
+
+
+/* DECORATIVE IMAGE */
+
+.store-decoration img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: contain;
+
+    object-position: right bottom;
+
+    display: block;
+}
+
+/* =========================================================
+   STORE DIVIDER
+========================================================= */
+
+.store-divider {
+
+    width: 1px;
+
+    height: 52px;
+
+    margin-left: auto;
+
+    margin-right: 45px;
+
+    background: #d8d2c9;
+
+    flex-shrink: 0;
+
+    z-index: 2;
+}
+
+
+
+/* =========================================================
+   PAGE 7 - OUR HERITAGE SECTION
+========================================================= */
+
+
+/* =========================================================
+   MAIN HERITAGE SECTION
+========================================================= */
+
+.heritage-section {
+
+    position: relative;
+
+    min-height: 760px;
+
+    background: #f8f5ef;
+
+    padding: 40px 30px 35px;
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   HERITAGE HEADER
+========================================================= */
+
+.heritage-header {
+
+    position: relative;
+
+    z-index: 2;
+
+    text-align: center;
+
+    margin-bottom: 24px;
+}
+
+
+/* =========================================================
+   TOP LABEL
+========================================================= */
+
+.heritage-label {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 16px;
+
+    margin-bottom: 16px;
+}
+
+
+/* LABEL LINES */
+
+.heritage-label span {
+
+    display: block;
+
+    width: 56px;
+
+    height: 1px;
+
+    background: #aaa;
+}
+
+
+/* LABEL TEXT */
+
+.heritage-label p {
+
+    margin: 0;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 8px;
+
+    font-weight: 500;
+
+    letter-spacing: 2px;
+
+    color: #777;
+
+    text-transform: uppercase;
+}
+
+
+/* =========================================================
+   MAIN HERITAGE HEADING
+========================================================= */
+
+.heritage-header h2 {
+
+    margin: 0;
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 52px;
+
+    font-weight: 500;
+
+    line-height: 0.95;
+
+    letter-spacing: -0.5px;
+
+    color: #74151d;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.heritage-description {
+
+    margin: 12px auto 0;
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 17px;
+
+    font-weight: 400;
+
+    line-height: 1.2;
+
+    color: #777;
+}
+
+
+/* =========================================================
+   MAIN HERITAGE CONTENT
+   Bootstrap row + col-lg-6 handles the two columns
+========================================================= */
+
+
+.heritage-content {
+
+    position: relative;
+
+    z-index: 2;
+
+    width: 100%;
+
+    max-width: 850px;
+
+    margin: 0 auto;
+
+    padding: 0;
+}
+
+/* Bootstrap ROW */
+
+.heritage-content .row {
+
+    align-items: center;
+}
+
+
+/* =========================================================
+   LEFT MAIN IMAGE
+========================================================= */
+
+.heritage-main-image {
+
+    width: 100%;
+
+    max-width: 450px;
+
+    aspect-ratio: 1.06 / 1;
+
+    overflow: hidden;
+
+    border-radius: 60px;
+
+    margin-left: 5px;
+}
+
+
+/* MAIN IMAGE */
+
+.heritage-main-image img {
+
+    width: 100%;
+
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+
+    object-position: center;
+}
+
+
+/* =========================================================
+   RIGHT STORY CONTENT
+========================================================= */
+
+.heritage-story-content {
+
+    width: 100%;
+
+    max-width: 430px;
+
+    margin-left: 0;
+
+    padding-left: 0;
+}
+
+
+/* =========================================================
+   STORY SMALL HEADING
+========================================================= */
+
+.heritage-story-heading {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 22px;
+}
+
+
+/* SMALL HEADING TEXT */
+
+.heritage-story-heading p {
+
+    margin: 0;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 8px;
+
+    font-weight: 500;
+
+    letter-spacing: 1.8px;
+
+    color: #777;
+
+    white-space: nowrap;
+}
+
+
+/* SMALL LINE */
+
+.heritage-story-heading span {
+
+    display: block;
+
+    width: 48px;
+
+    height: 1px;
+
+    background: #aaa;
+}
+
+
+/* =========================================================
+   STORY QUOTE
+========================================================= */
+
+.heritage-story-content blockquote {
+
+    margin: 0;
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 29px;
+
+    font-weight: 500;
+
+    font-style: italic;
+
+    line-height: 1.18;
+
+    color: #74151d;
+}
+
+
+/* =========================================================
+   STORY FOOTER
+========================================================= */
+
+.heritage-story-footer {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 22px;
+
+    margin-top: 24px;
+}
+
+
+/* AUTHOR */
+
+.heritage-author {
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 7px;
+
+    font-weight: 500;
+
+    letter-spacing: 1px;
+
+    color: #777;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   READ OUR STORY
+========================================================= */
+
+.heritage-read-link {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 6px;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 8px;
+
+    font-weight: 500;
+
+    color: #555;
+
+    text-decoration: none;
+
+    border-bottom: 1px solid #777;
+
+    padding-bottom: 4px;
+
+    white-space: nowrap;
+}
+
+
+/* ARROW */
+
+.heritage-read-link span {
+
+    font-size: 12px;
+
+    line-height: 1;
+}
+
+
+/* HOVER */
+
+.heritage-read-link:hover {
+
+    color: #74151d;
+
+    border-color: #74151d;
+}
+
+
+/* =========================================================
+   LEFT DECORATIVE TEXT
+========================================================= */
+
+.heritage-side-text {
+
+    position: absolute;
+
+    z-index: 3;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 6px;
+
+    font-weight: 500;
+
+    letter-spacing: 1.5px;
+
+    line-height: 1.6;
+
+    color: #777;
+}
+
+
+/* =========================================================
+   LEFT SIDE POSITION
+========================================================= */
+
+.heritage-side-left {
+
+    top: 105px;
+
+    left: 32px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+}
+
+
+/* LEFT SIDE WORDS */
+
+.heritage-side-left>span {
+
+    display: block;
+}
+
+
+/* =========================================================
+   LEFT VERTICAL LINE
+========================================================= */
+
+.heritage-side-line {
+
+    width: 1px;
+
+    height: 62px;
+
+    margin-top: 16px;
+
+    margin-left: 17px;
+
+    background: #aaa;
+}
+
+
+/* =========================================================
+   DECORATIVE FLOWER
+========================================================= */
+
+.heritage-flower {
+
+    width: 35px;
+
+    height: 35px;
+
+    margin-top: 18px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 27px;
+
+    color: #999;
+}
+
+
+/* =========================================================
+   OUR HERITAGE STORY LABEL
+========================================================= */
+
+.heritage-story-label {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 1px;
+
+    margin-top: 25px;
+}
+
+
+/* =========================================================
+   SMALL LEFT LINE
+========================================================= */
+
+.heritage-small-line {
+
+    width: 18px;
+
+    height: 1px;
+
+    margin-top: 15px;
+
+    background: #aaa;
+}
+
+
+/* =========================================================
+   TOP RIGHT FABRIC IMAGE
+========================================================= */
+
+.heritage-fabric-image {
+
+    position: absolute;
+
+    top: 165px;
+
+    right: 90px;
+
+    width: 130px;
+
+    height: 145px;
+
+    z-index: 3;
+
+    overflow: hidden;
+
+    border-radius: 0 0 0 55px;
+}
+
+
+/* FABRIC IMAGE */
+
+.heritage-fabric-image img {
+
+    width: 100%;
+
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+
+    object-position: center;
+}
+
+
+/* =========================================================
+   TOP RIGHT TEXT
+========================================================= */
+
+.heritage-right-label {
+
+    position: absolute;
+
+    top: 225px;
+
+    right: 30px;
+
+    z-index: 4;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 6px;
+
+    font-weight: 500;
+
+    line-height: 1.7;
+
+    letter-spacing: 1.5px;
+
+    color: #777;
+}
+
+
+/* RIGHT SMALL LINE */
+
+.heritage-right-label div {
+
+    width: 18px;
+
+    height: 1px;
+
+    margin-top: 12px;
+
+    background: #aaa;
+}
+
+
+/* =========================================================
+   RIGHT DECORATIVE LOTUS
+========================================================= */
+
+.heritage-lotus {
+
+    position: absolute;
+
+    right: -15px;
+
+    bottom: 80px;
+
+    width: 300px;
+
+    height: 360px;
+
+    z-index: 1;
+
+    pointer-events: none;
+
+    opacity: 0.35;
+}
+
+
+/* LOTUS IMAGE */
+
+.heritage-lotus img {
+
+    width: 100%;
+
+    height: 100%;
+
+    display: block;
+
+    object-fit: contain;
+
+    object-position: center;
+}
+
+
+
+
+
+/* =========================================================
+   BOTTOM LEFT TEXT
+   NO FABRIC IMAGE
+========================================================= */
+
+.heritage-bottom-left {
+
+    position: absolute;
+
+    left: 32px;
+
+    bottom: 55px;
+
+    z-index: 3;
+
+    display: flex;
+
+    flex-direction: column;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 6px;
+
+    font-weight: 500;
+
+    line-height: 1.7;
+
+    letter-spacing: 1.5px;
+
+    color: #777;
+}
+
+
+/* BOTTOM LEFT LINE */
+
+.heritage-bottom-left div {
+
+    width: 18px;
+
+    height: 1px;
+
+    margin-top: 10px;
+
+    background: #aaa;
+}
+
+
+/* =========================================================
+   BOTTOM RIGHT TEXT
+========================================================= */
+
+.heritage-bottom-right {
+
+    position: absolute;
+
+    right: 32px;
+
+    bottom: 55px;
+
+    z-index: 3;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 6px;
+
+    font-weight: 500;
+
+    line-height: 1.7;
+
+    letter-spacing: 1.5px;
+
+    color: #777;
+}
+
+
+/* BOTTOM RIGHT LINE */
+
+.heritage-bottom-right div {
+
+    width: 18px;
+
+    height: 1px;
+
+    margin-top: 10px;
+
+    background: #aaa;
+}
+
+
+/* =========================================================
+   DESKTOP COLUMN SPACING
+========================================================= */
+
+.heritage-content .col-lg-6:first-child {
+
+    display: flex;
+
+    justify-content: flex-start;
+}
+
+
+.heritage-content .col-lg-6:last-child {
+
+    display: flex;
+
+    justify-content: flex-end;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================================
+   PAGE 8 - TRUST & BRAND STATISTICS SECTION
+========================================================= */
+
+.trust-section {
+    position: relative;
+
+    min-height: 465px;
+
+    padding: 38px 7% 150px;
+
+    background: #f8f5ef;
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   MAIN CONTENT
+========================================================= */
+
+.trust-content {
+    position: relative;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+    z-index: 2;
+}
+
+
+/* =========================================================
+   TOP LABEL
+========================================================= */
+
+.trust-label {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    margin-bottom: 18px;
+}
+
+.trust-label span {
+    display: block;
+
+    width: 45px;
+    height: 1px;
+
+    background: #bdb8b0;
+}
+
+.trust-label p {
+    margin: 0;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 9px;
+    font-weight: 500;
+
+    letter-spacing: 2px;
+
+    color: #666;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   MAIN HEADING
+========================================================= */
+
+.trust-content h2 {
+    margin: 0;
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 48px;
+    font-weight: 500;
+
+    line-height: 0.98;
+
+    letter-spacing: -1px;
+
+    color: #74151d;
+}
+
+.trust-content h2 em {
+    font-style: italic;
+}
+
+
+/* FOUR STATISTICS - BOOTSTRAP ROW */
+
+.trust-stats.row {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: stretch;
+
+    width: 100%;
+    max-width: 920px;
+
+    margin: 30px auto 0;
+    padding: 0;
+}
+
+
+/* =========================================================
+   INDIVIDUAL STATISTIC
+========================================================= */
+
+.trust-stat {
+    flex: 1;
+
+    min-width: 0;
+
+    padding: 0 24px;
+
+    text-align: center;
+
+    border-right: 1px solid #d9d4cc;
+}
+
+
+/* Remove the last vertical divider */
+
+.trust-stat:last-child {
+    border-right: none;
+}
+
+
+/* =========================================================
+   STATISTIC NUMBER
+========================================================= */
+
+.trust-stat h3 {
+    margin: 0 0 7px;
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 52px;
+    font-weight: 500;
+
+    line-height: 1;
+
+    color: #74151d;
+
+    white-space: nowrap;
+}
+
+
+/* DAYS text beside 7 */
+
+.trust-stat h3 small {
+    font-size: 0.65em;
+
+    font-weight: 500;
+}
+
+
+/* =========================================================
+   STATISTIC DESCRIPTION
+========================================================= */
+
+.trust-stat p {
+    margin: 0;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 9px;
+    font-weight: 400;
+
+    line-height: 1.6;
+
+    letter-spacing: 1.5px;
+
+    color: #666;
+}
+
+
+/* =========================================================
+   SHORT LINE UNDER EACH STATISTIC
+========================================================= */
+
+.trust-stat-line {
+    display: block;
+
+    width: 20px;
+    height: 1px;
+    margin: 12px auto 0;
+
+
+
+    background: #aaa69f;
+
+
+}
+
+/* Align all four lines at the same height on desktop */
+
+@media (min-width: 576px) {
+    .trust-stat {
+        position: relative;
+        padding-bottom: 22px;
+    }
+
+    .trust-stat-line {
+        position: absolute;
+        /* line parent ke bottom se 8px neeche nikalti hai. */
+        bottom: -8px;
+        left: 50%;
+        /* Element ko uski width ke aadhe jitna left shift karke center karna */
+        transform: translateX(-50%);
+        /* Default margins remove karna */
+        margin: 0;
+    }
+}
+
+
+/* =========================================================
+   LEFT / RIGHT DECORATIVE TEXT
+========================================================= */
+
+.trust-side-text {
+    position: absolute;
+
+    display: flex;
+    flex-direction: column;
+
+    z-index: 3;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 6px;
+    font-weight: 500;
+
+    line-height: 1.6;
+
+    letter-spacing: 1.3px;
+
+    color: #777;
+}
+
+
+/* LEFT SIDE */
+
+.trust-side-left {
+    top: 32px;
+    left: 35px;
+
+    align-items: flex-start;
+}
+
+
+/* RIGHT SIDE */
+
+.trust-side-right {
+    right: 30px;
+    bottom: 85px;
+
+    align-items: flex-start;
+}
+
+
+/* =========================================================
+   DECORATIVE SHORT LINES
+========================================================= */
+
+.trust-side-line {
+    width: 1px;
+    height: 67px;
+
+    margin: 10px 0 10px 18px;
+
+    background: #aaa69f;
+}
+
+.trust-short-line {
+    width: 20px;
+    height: 1px;
+
+    margin-top: 10px;
+
+    background: #aaa69f;
+}
+
+
+/* =========================================================
+   LOTUS IMAGE - RIGHT SIDE
+========================================================= */
+
+.trust-lotus {
+    position: absolute;
+    top: 45px;
+    right: -25px;
+    width: 280px;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.trust-lotus img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* =========================================================
+   FLOWING SILK IMAGE - BOTTOM
+========================================================= */
+
+.trust-silk {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+
+    width: 100%;
+    height: 140px;
+
+    z-index: 1;
+    pointer-events: none;
+}
+
+.trust-silk img {
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center 60%;
+}
+
+
+
+
+
+
+
+
+
+
+/* =========================================================
+   PAGE 9 - INSTAGRAM GALLERY
+========================================================= */
+
+.instagram-section {
+    padding: 38px 0 40px;
+    background: #f8f5ef;
+    overflow: hidden;
+}
+
+/* SECTION HEADER */
+
+.instagram-header {
+    margin-bottom: 28px;
+}
+
+/* LABEL */
+
+.instagram-label {
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.instagram-label span {
+    width: 45px;
+    height: 1px;
+    background: #bdb8b0;
+}
+
+.instagram-label p {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    color: #666;
+}
+
+/* MAIN HEADING: Same font and color as existing sections */
+
+.instagram-header h2 {
+    margin: 0;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 42px;
+    font-weight: 500;
+    line-height: 1;
+    color: #74151d;
+}
+
+/* DESCRIPTION */
+
+.instagram-description {
+    margin: 10px auto 0;
+    padding: 0 15px;
+    font-family: "Inter", sans-serif;
+    font-size: 11px;
+    line-height: 1.6;
+    color: #666;
+}
+
+/* IMAGE GALLERY */
+
+.instagram-gallery {
+    padding: 0 12px;
+}
+
+.instagram-card {
+    position: relative;
+    width: 100%;
+    /* width aur height equal hongi yaani square shape banegi. */
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    background: #e8e1d7;
+}
+
+/* Reuse the same image fitting approach as product images */
+
+.instagram-card img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+/* IMAGE HOVER */
+
+.instagram-card:hover img {
+    transform: scale(1.05);
+}
+
+/* INSTAGRAM ICON - TOP RIGHT */
+
+.instagram-card i {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+
+    left: auto;
+    transform: none;
+
+    font-size: 16px;
+    color: #fff;
+
+    opacity: 1;
+    pointer-events: none;
+
+}
+
+
+/* FOLLOW BUTTON */
+
+.instagram-follow-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 28px;
+    padding: 11px 20px;
+    border: 1px solid #74151d;
+    color: #74151d;
+    font-family: "Inter", sans-serif;
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 1.3px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.instagram-follow-button:hover {
+    background: #74151d;
+    color: #fff;
+}
+
+.instagram-follow-button span {
+    font-size: 14px;
+    line-height: 1;
+}
+
+
+
+
+
+
+
+
+/* =========================================================
+   PAGE 10 - NEWSLETTER SECTION
+========================================================= */
+
+.newsletter-section {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 4%;
+    padding: 0 5.3%;
+    background: #f8f5ef;
+    overflow: hidden;
+}
+
+/* LEFT CONTENT */
+
+.newsletter-content {
+    position: relative;
+    z-index: 2;
+    flex: 1;
+    min-width: 0;
+    padding: 80px 0 45px;
+}
+
+/* TOP LABEL */
+
+.newsletter-label {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.newsletter-label span {
+    width: 35px;
+    height: 1px;
+    flex-shrink: 0;
+    background: #bcb5aa;
+}
+
+.newsletter-label p {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #777;
+}
+
+/* MAIN HEADING */
+
+.newsletter-content h2 {
+    margin: 0 0 12px;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 48px;
+    font-weight: 500;
+    line-height: 1;
+    color: #74151d;
+}
+
+.newsletter-content h2 em {
+    font-style: italic;
+}
+
+/* DESCRIPTION */
+
+.newsletter-description {
+    max-width: 470px;
+    margin: 0 0 26px;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 18px;
+    line-height: 1.3;
+    color: #666;
+}
+
+/* EMAIL FORM */
+
+.newsletter-form {
+    display: flex;
+    width: 100%;
+    max-width: 480px;
+    min-height: 43px;
+    border: 1px solid #bcb8b0;
+}
+
+.newsletter-form input {
+    flex: 1;
+    width: 0;
+    min-width: 0;
+    padding: 0 17px;
+    border: 0;
+    outline: none;
+    background: transparent;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 14px;
+    color: #333;
+}
+
+.newsletter-form input::placeholder {
+    color: #888;
+}
+
+.newsletter-form button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    padding: 0 24px;
+    border: 0;
+    background: #74151d;
+    color: #fff;
+    font-family: "Inter", sans-serif;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+}
+
+.newsletter-form button span {
+    font-size: 17px;
+}
+
+.newsletter-form button:hover {
+    background: #571017;
+}
+
+/* PRIVACY MESSAGE */
+
+.newsletter-privacy {
+    margin: 10px 0 0;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 12px;
+    font-style: italic;
+    color: #777;
+}
+
+/* THREE BENEFITS */
+
+.newsletter-benefits {
+    display: flex;
+    align-items: stretch;
+    margin-top: 60px;
+}
+
+.newsletter-benefit {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+    min-width: 0;
+    padding: 0 18px;
+    border-right: 1px solid #d9d2c8;
+}
+
+.newsletter-benefit:first-child {
+    padding-left: 0;
+}
+
+.newsletter-benefit:last-child {
+    border-right: 0;
+}
+
+.newsletter-benefit-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background: #f0e7e1;
+    color: #74151d;
+}
+
+.newsletter-benefit-icon i {
+    font-size: 22px;
+}
+
+.newsletter-benefit h3 {
+    margin: 0 0 5px;
+    font-family: "Inter", sans-serif;
+    font-size: 8px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    color: #555;
+}
+
+.newsletter-benefit p {
+    margin: 0;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 12px;
+    line-height: 1.3;
+    color: #777;
+}
+
+/* RIGHT MODEL IMAGE */
+
+.newsletter-image {
+    position: relative;
+    z-index: 1;
+    flex: 0 0 43%;
+    height: 500px;
+    overflow: hidden;
+    border-radius: 0 0 55% 55%;
+}
+
+.newsletter-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+}
+
+/* RIGHT SIDE DECORATIVE TEXT */
+
+.newsletter-side-text,
+.newsletter-bottom-text {
+    position: absolute;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    font-family: "Inter", sans-serif;
+    font-size: 7px;
+    font-weight: 500;
+    line-height: 1.7;
+    letter-spacing: 1px;
+    color: #777;
+}
+
+.newsletter-side-text {
+    top: 35px;
+    right: 1.5%;
+}
+
+.newsletter-side-line,
+.newsletter-short-line {
+    width: 18px;
+    height: 1px;
+    margin-top: 10px;
+    background: #a86d73;
+}
+
+.newsletter-bottom-text {
+    right: 1.5%;
+    bottom: 55px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================================
+   PAGE 11 - COMPLETE FOOTER
+========================================================= */
+
+.site-footer {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    background: #f8f5ef;
+    color: #555;
+    font-family: "Inter", sans-serif;
+    box-sizing: border-box;
+}
+
+.site-footer *,
+.site-footer *::before,
+.site-footer *::after {
+    box-sizing: border-box;
+}
+
+/* =========================================================
+   TOP FOOTER
+========================================================= */
+
+.footer-main {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 2.5%;
+
+    padding: 65px 4.3% 45px;
+    background: #f8f5ef;
+}
+
+.footer-brand {
+    flex: 0 0 26%;
+    min-width: 0;
+}
+
+.footer-logo {
+    display: inline-block;
+    margin-bottom: 28px;
+
+    font-family: "Cormorant Garamond", serif;
+    font-size: 42px;
+    font-weight: 600;
+    font-style: italic;
+    line-height: 1;
+
+    color: #f52232;
+    text-decoration: none;
+}
+
+.footer-logo sup {
+    position: relative;
+    top: -12px;
+    margin-left: 2px;
+    font-family: "Inter", sans-serif;
+    font-size: 10px;
+    font-style: normal;
+}
+
+.footer-brand h2 {
+    margin: 0 0 15px;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 27px;
+    font-weight: 500;
+    line-height: 1.02;
+    color: #74151d;
+}
+
+.footer-description {
+    max-width: 290px;
+    margin: 0;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 15px;
+    line-height: 1.4;
+    color: #777;
+}
+
+.footer-brand-line {
+    display: block;
+    width: 22px;
+    height: 1px;
+    margin: 20px 0 16px;
+    background: #a52630;
+}
+
+.footer-tagline {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    font-size: 8px;
+    font-weight: 500;
+    line-height: 1.7;
+    letter-spacing: 2px;
+    color: #777;
+}
+
+/* =========================================================
+   SHOP, HELP AND COMPANY
+========================================================= */
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+}
+
+.footer-column:nth-of-type(2) {
+    flex: 0 0 10%;
+}
+
+.footer-column:nth-of-type(3) {
+    flex: 0 0 14%;
+}
+
+.footer-column:nth-of-type(4) {
+    flex: 0 0 15%;
+}
+
+.footer-column h3,
+.footer-contact-group h3 {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    font-size: 9px;
+    font-weight: 500;
+    line-height: 1.4;
+    letter-spacing: 2px;
+    color: #555;
+}
+
+.footer-heading-line {
+    display: block;
+    width: 20px;
+    height: 1px;
+    margin: 12px 0 15px;
+    background: #b77b80;
+}
+
+.footer-column a {
+    display: block;
+    margin-bottom: 12px;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 13px;
+    line-height: 1.3;
+    color: #777;
+    text-decoration: none;
+    transition: color 0.25s ease;
+}
+
+.footer-column a:hover,
+.footer-contact a:hover {
+    color: #74151d;
+}
+
+/* =========================================================
+   CONTACT AND SOCIALS
+========================================================= */
+
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+    flex: 0 0 23%;
+    min-width: 0;
+}
+
+.footer-contact-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+}
+
+.footer-contact-group>a {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 9px;
+
+    font-family: "Cormorant Garamond", serif;
+    font-size: 13px;
+    line-height: 1.35;
+    color: #777;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.footer-contact-group>a>i {
+    flex-shrink: 0;
+    font-size: 14px;
+    line-height: 1.3;
+    color: #555;
+}
+
+.footer-contact-group+.footer-contact-group {
+    margin-top: 13px;
+    padding-top: 14px;
+    border-top: 1px solid #cda6a7;
+}
+
+.footer-socials {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.footer-socials a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #444;
+    text-decoration: none;
+    transition: color 0.25s ease;
+}
+
+.footer-socials a i {
+    font-size: 16px;
+}
+
+.footer-socials a:hover {
+    color: #74151d;
+}
+
+/* =========================================================
+   BOTTOM FOOTER - SAREE IMAGE
+========================================================= */
+
+.footer-bottom {
+    position: relative;
+    isolation: isolate;
+    width: 100%;
+    min-height: 300px;
+    padding: 0 4.3% 12px;
+    overflow: hidden;
+
+    background: #f8f5ef;
+    color: #fff;
+}
+
+/* SAREE IMAGE */
+
+.footer-silk-art {
+    display: block !important;
+    position: absolute;
+    z-index: -1;
+
+    left: 0;
+    bottom: 0;
+
+    width: 100%;
+    height: 300px;
+
+    object-fit: cover;
+    object-position: center bottom;
+
+    pointer-events: none;
+}
+
+/* =========================================================
+   SERVICE HIGHLIGHTS
+========================================================= */
+
+.footer-services {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    min-height: 115px;
+    padding: 15px 0;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.45);
+    padding-top: 100px;
+}
+
+.footer-service {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 0 22px;
+
+    border-right: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.footer-service:first-child {
+    padding-left: 30px;
+}
+
+.footer-service:last-child {
+    border-right: none;
+}
+
+.footer-service-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 50px;
+
+    width: 50px;
+    height: 50px;
+
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    border-radius: 50%;
+    color: #fff;
+}
+
+.footer-service-icon i {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    line-height: 1;
+}
+
+.footer-service h4 {
+    margin: 0 0 5px;
+    padding: 0;
+
+    font-family: "Inter", sans-serif;
+    font-size: 10px;
+    font-weight: 500;
+    line-height: 1.5;
+    letter-spacing: 1px;
+    color: #fff;
+}
+
+.footer-service p {
+    margin: 0;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 13px;
+    line-height: 1.4;
+    color: #fff;
+}
+
+/* =========================================================
+   COPYRIGHT, POLICIES AND PAYMENTS
+========================================================= */
+
+.footer-legal {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+
+    min-height: 60px;
+    padding-top: 50px;
+}
+
+.footer-copyright {
+    flex-shrink: 0;
+    margin: 0;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 13px;
+    line-height: 1.4;
+    color: #fff;
+}
+
+.footer-policy-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.footer-policy-links a {
+    padding: 0 12px;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 12px;
+    line-height: 1.5;
+    color: #fff;
+    text-decoration: none;
+    border-right: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.footer-policy-links a:last-child {
+    border-right: none;
+}
+
+.footer-policy-links a:hover {
+    color: #f3d4b0;
+}
+
+/* =========================================================
+   PAYMENT METHODS
+========================================================= */
+
+.footer-payments {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-shrink: 0;
+    flex-wrap: wrap;
+    gap: 12px;
+    color: #fff;
+}
+
+.footer-secure {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding-right: 12px;
+
+    font-family: "Cormorant Garamond", serif;
+    font-size: 12px;
+    white-space: nowrap;
+
+    border-right: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.footer-payments>strong {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 800;
+    font-style: italic;
+    color: #fff;
+}
+
+.footer-mastercard {
+    display: inline-flex;
+    align-items: center;
+    width: 28px;
+    height: 20px;
+}
+
+.footer-mastercard i {
+    display: block;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #ed1c24;
+}
+
+.footer-mastercard i+i {
+    margin-left: -6px;
+    background: #f5a623;
+    opacity: 0.95;
+}
+
+.footer-cod {
+    padding: 4px 7px;
+    font-family: "Inter", sans-serif;
+    font-size: 8px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 2px;
+}
+
+
+
+
+
+
+
